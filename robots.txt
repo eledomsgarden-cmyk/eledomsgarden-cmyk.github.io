@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://eledomsgarden-cmyk.github.io/sitemap.xml
+Sitemap: https://eledomsgarden.com/sitemap.xml
