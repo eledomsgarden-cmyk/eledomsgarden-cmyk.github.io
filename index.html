@@ -269,6 +269,12 @@ body:not([data-v])>main,body:not([data-v])>main>#home{display:block}
 </style>
 </head>
 <body>
+<div class="a11y-skip-bar" role="navigation" aria-label="無障礙快捷跳轉">
+  <a href="#main9" class="a11y-skip">跳至主要內容</a>
+  <a href="#contact" class="a11y-skip" id="a11ySkipContact">直接聯絡沐霏（預約與信箱 eledomsgarden@gmail.com）</a>
+</div>
+<div id="a11yLive" class="sr-only" aria-live="polite" aria-atomic="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+
 <div id="fzctrl" role="region" aria-label="字體大小調整">
   <div id="fzpanel" hidden role="group" aria-label="選擇五種字體大小">
     <button type="button" data-lv="4">超大</button>
@@ -485,7 +491,7 @@ nav{background:var(--bg);border-bottom:1px solid var(--line)}
 </header>
 </div>
 <button id="totop" hidden>⬆ 功能選單</button>
-<div id="more"><h1>更多</h1><p>想慢慢逛的時候，從這裡看。</p><h3>沐霏和夥伴</h3><div class="mg9"><button data-h="about"><b>認識沐霏</b><small>沐霏是誰、為什麼有這座花園</small></button><button data-h="partner"><b>成為沐霏的夥伴</b><small>加入方式、會員價和回饋，只講重點</small></button><button data-h="step6"><b>請小山雀送封信</b><small>把貓咪和今天的香氣做成圖片，分享給朋友</small></button><button data-h="share"><b>有緣人的分享</b><small>傳照片和心得，也可以只給沐霏看</small></button></div><h3>🍵 桃花園茶水間</h3><div class="mg9"><button data-h="supp"><b>日常植萃飲品與營養補給</b><small>寧夏杞子紅、光芒薑黃、悠活 9、悠酵-4 繪本小故事</small></button></div><h3>新手和手作</h3><div class="mg9"><button data-h="newbie"><b>三十天香氣小任務</b><small>一天一件小事，做到就開一朵花</small></button><button data-h="newbie" data-nbjump="nb-calc"><b>調油比例計算機</b><small>選容量與濃度，一秒算出精準滴數</small></button><button data-h="newbie" data-nbjump="nb-mix"><b>生活調香靈感盒</b><small>6 大居家與儀式感擴香配方</small></button><button data-rec9="1"><b>自己在家做</b><small>三個小配方，先看看就好</small></button></div><h3>再看細一點</h3><div class="mg9"><button data-h="now"><b>身體•呢喃｜放鬆香氣總覽</b><small>挑選身體想放慢放鬆的部位與香氣氛圍</small></button><button data-h="me"><b>命定•藍圖｜五個系統總覽</b><small>生日算出來的完整推薦，可以做成圖片</small></button><button data-h="own"><b>我的精油</b><small>手邊的精油，各自能陪你什麼</small></button><button data-h="garden"><b>心情•絮語｜逛逛心靈花園</b><small>跟二十一隻小動物說說話</small></button><button data-h="angel"><b>上天的訊息</b><small>靜下來，抽一張香氣卡</small></button><button data-h="season"><b>桃花園的二十四節氣</b><small>換個節氣和天氣，看河邊的風景</small></button></div><h3>單獨看一個系統</h3><div class="mg9"><button data-h="numbers"><b>生命靈數</b><small>一到九號人</small></button><button data-h="mbti"><b>MBTI</b><small>十六種類型</small></button><button data-h="maya"><b>瑪雅曆</b><small>二十個圖騰、十三個調性</small></button><button data-h="hd"><b>人類圖</b><small>五種類型</small></button><button data-h="astro"><b>占星</b><small>十二星座和本命盤</small></button><button data-h="mood"><b>情緒</b><small>每種心情適合的香氣</small></button><button data-h="chakras"><b>脈輪</b><small>七個脈輪和精油</small></button></div><h3>隱私與本機紀錄</h3><div class="mg9"><button type="button" id="moreClrBtn"><b>🗑️ 清除本機紀錄</b><small>清空暱稱、生日、選油與預約草稿（僅存於此裝置）</small></button><button data-h="step7"><b>🔒 隱私權說明</b><small>查看完整個資告知與聯絡沐霏方式</small></button></div><h3>查精油</h3><div class="mg9"><button data-h="ingredients"><b>用成分找複方</b><small>想要的成分，在哪幾瓶裡</small></button><button data-h="blends"><b>複方</b><small>全部複方介紹</small></button><button data-h="singles"><b>單方</b><small>全部單方介紹</small></button><button data-h="kits"><b>套組</b><small>套組裡有什麼</small></button><button data-h="supp"><b>營養保健品</b><small>官網介紹整理</small></button><button data-h="prices"><b>價格表</b><small>台灣建議零售價</small></button><button data-h="notes"><b>說明</b><small>資料從哪裡來</small></button></div><div class="pwa-box" id="pwaGuide">
+<div id="more"><h1>更多</h1><p>想慢慢逛的時候，從這裡看。</p><h3>沐霏和夥伴</h3><div class="mg9"><button data-h="about"><b>認識沐霏</b><small>沐霏是誰、為什麼有這座花園</small></button><button data-h="partner"><b>成為沐霏的夥伴</b><small>加入方式、會員價和回饋，只講重點</small></button><button data-h="step5"><b>請小山雀送封信</b><small>把貓咪和今天的香氣做成圖片，分享給朋友</small></button><button data-h="share"><b>有緣人的分享</b><small>傳照片和心得，也可以只給沐霏看</small></button></div><h3>🍵 桃花園茶水間</h3><div class="mg9"><button data-h="supp"><b>日常植萃飲品與營養補給</b><small>寧夏杞子紅、光芒薑黃、悠活 9、悠酵-4 繪本小故事</small></button></div><h3>新手和手作</h3><div class="mg9"><button data-h="newbie"><b>三十天香氣小任務</b><small>一天一件小事，做到就開一朵花</small></button><button data-h="newbie" data-nbjump="nb-calc"><b>調油比例計算機</b><small>選容量與濃度，一秒算出精準滴數</small></button><button data-h="newbie" data-nbjump="nb-mix"><b>生活調香靈感盒</b><small>6 大居家與儀式感擴香配方</small></button><button data-rec9="1"><b>自己在家做</b><small>三個小配方，先看看就好</small></button></div><h3>再看細一點</h3><div class="mg9"><button data-h="now"><b>身體•呢喃｜放鬆香氣總覽</b><small>挑選身體想放慢放鬆的部位與香氣氛圍</small></button><button data-h="me"><b>命定•藍圖｜五個系統總覽</b><small>生日算出來的完整推薦，可以做成圖片</small></button><button data-h="own"><b>我的精油</b><small>手邊的精油，各自能陪你什麼</small></button><button data-h="garden"><b>心情•絮語｜逛逛心靈花園</b><small>跟二十一隻小動物說說話</small></button><button data-h="angel"><b>上天的訊息</b><small>靜下來，抽一張香氣卡</small></button><button data-h="season"><b>桃花園的二十四節氣</b><small>換個節氣和天氣，看河邊的風景</small></button></div><h3>單獨看一個系統</h3><div class="mg9"><button data-h="numbers"><b>生命靈數</b><small>一到九號人</small></button><button data-h="mbti"><b>MBTI</b><small>十六種類型</small></button><button data-h="maya"><b>瑪雅曆</b><small>二十個圖騰、十三個調性</small></button><button data-h="hd"><b>人類圖</b><small>五種類型</small></button><button data-h="astro"><b>占星</b><small>十二星座和本命盤</small></button><button data-h="mood"><b>情緒</b><small>每種心情適合的香氣</small></button><button data-h="chakras"><b>脈輪</b><small>七個脈輪和精油</small></button></div><h3>隱私與本機紀錄</h3><div class="mg9"><button type="button" id="moreClrBtn"><b>🗑️ 清除本機紀錄</b><small>清空暱稱、生日、選油與預約草稿（僅存於此裝置）</small></button><button data-h="step7"><b>🔒 隱私權說明</b><small>查看完整個資告知與聯絡沐霏方式</small></button></div><h3>查精油</h3><div class="mg9"><button data-h="ingredients"><b>用成分找複方</b><small>想要的成分，在哪幾瓶裡</small></button><button data-h="blends"><b>複方</b><small>全部複方介紹</small></button><button data-h="singles"><b>單方</b><small>全部單方介紹</small></button><button data-h="kits"><b>套組</b><small>套組裡有什麼</small></button><button data-h="supp"><b>營養保健品</b><small>官網介紹整理</small></button><button data-h="prices"><b>價格表</b><small>台灣建議零售價</small></button><button data-h="notes"><b>說明</b><small>資料從哪裡來</small></button></div><div class="pwa-box" id="pwaGuide">
   <div class="pwa-hd">
     <b>把沐霏的桃花園放到手機桌面</b>
     <div class="pwa-os" role="tablist" aria-label="選擇手機系統">
@@ -909,7 +915,7 @@ body:not(.showus) .ushide,body:not(.showus) .usonly{display:none!important}#usba
   <div id="meout"><p class="hint">沒有出生時間也可以算，但不會有人類圖和上升星座。算過一次後，每一位的出生資料都會記在這台裝置的瀏覽器裡，下次打開不用重填。</p></div>
   <details class="nd"><summary>🔎 推薦的順序是怎麼排的？</summary><p>「最值得入手」只是依推薦名單整理的購買參考，沒有考慮台灣售價、容量和你的預算，價格只有美國官網的數字可以參考，實際請以台灣官網為準。排名方式：把五個系統裡你對到的每個課題底下的精油全部加總，先看有幾個系統把它列為「優先推薦」，再看總共被幾個系統對到，最後看對應原因的多寡；台灣有賣的再往上。</p></details>
   <p class="hint">這只是把前面各分頁的結果合在一起看，各系統本身都沒有科學根據，精油配對是我的歸類，不是悠樂芳官方說法，也不能取代醫療或心理專業的協助。</p>
-<div id="me5" hidden><button class="shbtn wide" data-h="step6">繼續看人生風景 ›</button></div>
+<div id="me5" hidden><button class="shbtn wide" data-h="step6">去岸邊抽祝福卡 ›</button></div>
 </section>
 
 <section id="own" hidden>
@@ -1144,8 +1150,8 @@ body:not(.showus) .ushide,body:not(.showus) .usonly{display:none!important}#usba
  <label class="lbl" for="sh-tx" style="display:block">1. 想留下的心情、香氣感受或活動心得</label>
  <textarea id="sh-tx" class="hdin" rows="4" maxlength="300" placeholder="例如：今天聞到舒靜覺得心慢了下來、手作滾珠瓶好好玩、每次回來都很放鬆…"></textarea>
  <p class="hint" style="margin:4px 0 0"><span id="shn">0</span>／300 字（寫香氣與心情就好，不寫治療或改善疾病）。</p><p class="sw" id="shw" role="status" hidden></p>
- <div class="lbl">2. 幫這棵樹取個種樹人的暱稱（可留空，或沿用上次暱稱如「蛋捲」累積自己的小樹林）</div>
- <input type="text" id="sh-nm" class="hdin" maxlength="12" placeholder="例如：蛋捲（可留空）">
+ <label class="lbl" for="sh-nm">2. 幫這棵樹取個種樹人的暱稱（可留空，或沿用上次暱稱如「蛋捲」累積自己的小樹林）</label>
+ <input type="text" id="sh-nm" aria-label="種樹人的暱稱，可留空" class="hdin" maxlength="12" placeholder="例如：蛋捲（可留空）">
  <div class="lbl">3. 挑選這棵桃花樹的花色</div>
  <div class="orch-col" id="shcol"></div>
  <div class="lbl">4. 想附上今天的照片嗎？（選填，直接從手機／電腦挑選）</div>
@@ -1168,7 +1174,7 @@ body:not(.showus) .ushide,body:not(.showus) .usonly{display:none!important}#usba
  <div class="op-grid">
   <div class="op-it c1"><span class="op-ic"><svg class="nbi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#a82845" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="2.6" fill="#f8bfd0"/><circle cx="15.8" cy="10.8" r="2.6" fill="#fde0e8"/><circle cx="14.3" cy="15.2" r="2.6" fill="#f8bfd0"/><circle cx="9.7" cy="15.2" r="2.6" fill="#fde0e8"/><circle cx="8.2" cy="10.8" r="2.6" fill="#f8bfd0"/><circle cx="12" cy="12" r="1.7" fill="#e5aa42" stroke="none"/></svg></span><div><b>只寫香氣與心情</b><small>不提醫療療效或疾病</small></div></div>
   <div class="op-it c2"><span class="op-ic"><svg class="nbi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3c8a62" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="12" rx="3" fill="#dff3e8"/><circle cx="12" cy="13" r="3" fill="#fff"/><path d="M9 7l1.2-2h3.6L15 7"/></svg></span><div><b>照片先問過親友</b><small>有拍到他人都尊重意願</small></div></div>
-  <div class="op-it c3"><span class="op-ic"><svg class="nbi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7e5ca3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9v-5l7-3Z" fill="#ede4f7"/><path d="M9.2 12l2 2 3.8-4"/></svg></span><div><b>安心驗證・隨時可刪</b><small>Google 驗證防洗版・只顯示暱稱不露信箱</small></div></div>
+  <div class="op-it c3"><span class="op-ic"><svg class="nbi" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7e5ca3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9v-5l7-3Z" fill="#ede4f7"/><path d="M9.2 12l2 2 3.8-4"/></svg></span><div><b>安心驗證・隨時可刪</b><small>免登入種樹・只顯示暱稱不露信箱</small></div></div>
  </div>
 </div>
 </section>
@@ -1433,7 +1439,7 @@ document.getElementById("diybox").addEventListener("click",e=>{if(!e.target.clos
   </div>
   </div><div>
   <h2>📝 要傳給沐霏的訊息</h2>
-  <label style="display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:14px;cursor:pointer;min-height:44px"><input type="checkbox" id="ct-inc-oil" style="width:18px;height:18px;accent-color:#a82845"><span>在訊息中附上剛才遇見的香氣參考（未勾選不自動帶入）</span></label>
+  <label style="display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:14px;cursor:pointer;min-height:44px"><input type="checkbox" id="ct-inc-oil" aria-label="在訊息中附上剛才遇見的香氣參考，未勾選不自動帶入" style="width:18px;height:18px;accent-color:#a82845"><span>在訊息中附上剛才遇見的香氣參考（未勾選不自動帶入）</span></label>
   <textarea id="ctmsg" aria-label="要傳給沐霏的訊息內容" class="hdin" rows="11" readonly style="font-size:16px;line-height:1.6;resize:vertical"></textarea>
   <div class="chips" style="margin-top:8px"><button class="chip on" data-ctcopy="1">📋 複製訊息</button><button class="chip" data-go2="now">📷 做「香氣氛圍」圖</button><button class="chip" data-go2="me">📷 做「我的總覽」圖</button></div>
   <p class="hint" id="ctcopied" style="margin:6px 0 0"></p>
@@ -2552,7 +2558,7 @@ const GT=["平日上午","平日下午","平日晚上","週六上午","週六下
 const OWNER={line:"",lineUrl:"",email:"eledomsgarden@gmail.com",tel:"",note:"",ig:"eledomsgarden",boxUrl:"",joinTwUrl:"",joinGlobalUrl:"",bookingFormUrl:"",bookingCalUrl:"",statsUrl:""};
 // 寄信：三種訊息（ct 約時間、g 團體手作、sh 分享）按下去時才帶入當時寫好的內容
 const OMS={ct:["想跟沐霏聊聊","#ctmsg"],g:["登記團體手作","#gmsg"],sh:["我想分享","#shmsg"]};
-const omHtml=k=>OWNER.email?`<div class="om"><div class="om2">${OWNER.lineUrl?`<a class="ig9" href="${esc(OWNER.lineUrl)}" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="7" width="28" height="24" rx="10"/><path d="M14 19h12M14 14h8"/></svg><span><b>加沐霏官方 LINE</b><span>台灣朋友最方便</span></span></a>`:""}<a data-om="${k}" href="mailto:${esc(OWNER.email)}"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="5" y="9" width="30" height="22" rx="4"/><path d="M6 12l14 11 14-11"/></svg><span><b>寄信給沐霏</b><span>直接帶出信箱與文字</span></span></a>${OWNER.ig?`<a class="ig9" data-omi="${k}" href="https://www.instagram.com/${esc(OWNER.ig)}/" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 6C11 6 5 11.500 5 18.500c0 4 2 7.300 5.300 9.500L10 34l6-3.300c1.300.3 2.600.4 4 .4 9 0 15-5.600 15-12.600S29 6 20 6Z"/><path d="M13 18.500h.1M20 18.500h.1M27 18.500h.1" stroke-width="3.500"/></svg><span><b>用 IG 私訊沐霏</b><span>幫你複製好文字</span></span></a>`:""}</div><p class="hint omh" role="status">${k==="sh"?"📎 照片請於信中或 IG 附上・按下傳送才送出":"✨ 按下「傳送」沐霏才會收到喔"}</p>${k==="sh"?`<div class="om3">`:`<details class="om4"><summary>✨ 更多聯絡小工具</summary><div class="om3">`}${k==="sh"?`<button data-omt="${k}">📋 複製文字</button>`:""}<button data-omc="1">📧 複製信箱</button>${OWNER.ig?`<a href="https://www.instagram.com/${esc(OWNER.ig)}/" target="_blank" rel="noopener">🌸 看 IG</a>`:""}</div>${k==="sh"?"":"</details>"}<b class="oma">✉️ ${esc(OWNER.email)}</b></div>`:"";
+const omHtml=k=>OWNER.email?`<div class="om"><div class="om2">${OWNER.lineUrl?`<a class="ig9" href="${esc(OWNER.lineUrl)}" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="7" width="28" height="24" rx="10"/><path d="M14 19h12M14 14h8"/></svg><span><b>加沐霏官方 LINE</b><span>台灣朋友最方便</span></span></a>`:""}<a data-om="${k}" href="mailto:${esc(OWNER.email)}" aria-label="寄信給沐霏，開啟郵件軟體寄送至 eledomsgarden@gmail.com"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="5" y="9" width="30" height="22" rx="4"/><path d="M6 12l14 11 14-11"/></svg><span><b>寄信給沐霏</b><span>直接帶出信箱與文字</span></span></a>${OWNER.ig?`<a class="ig9" data-omi="${k}" href="https://www.instagram.com/${esc(OWNER.ig)}/" aria-label="用 Instagram 私訊沐霏，會先幫您複製好訊息文字" target="_blank" rel="noopener"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 6C11 6 5 11.500 5 18.500c0 4 2 7.300 5.300 9.500L10 34l6-3.300c1.300.3 2.600.4 4 .4 9 0 15-5.600 15-12.600S29 6 20 6Z"/><path d="M13 18.500h.1M20 18.500h.1M27 18.500h.1" stroke-width="3.500"/></svg><span><b>用 IG 私訊沐霏</b><span>幫你複製好文字</span></span></a>`:""}</div><p class="hint omh" role="status">${k==="sh"?"📎 照片請於信中或 IG 附上・按下傳送才送出":"✨ 按下「傳送」沐霏才會收到喔"}</p>${k==="sh"?`<div class="om3">`:`<details class="om4"><summary>✨ 更多聯絡小工具</summary><div class="om3">`}${k==="sh"?`<button data-omt="${k}">📋 複製文字</button>`:""}<button data-omc="1" aria-label="複製沐霏的品牌信箱 eledomsgarden@gmail.com">📧 複製信箱</button>${OWNER.ig?`<a href="https://www.instagram.com/${esc(OWNER.ig)}/" target="_blank" rel="noopener">🌸 看 IG</a>`:""}</div>${k==="sh"?"":"</details>"}<b class="oma">✉️ ${esc(OWNER.email)}</b></div>`:"";
 function omParts(k,max){const[t,id]=OMS[k],c=S.ct||{},nm=VNAME||"",su="【桃花園】"+t+(nm?"："+nm:"");let b=$(id).value;if(k==="ct"&&b.startsWith("（"))b="沐霏你好 🌿\n";if(encodeURIComponent(b).length>max)b="（訊息比較長，請在這裡貼上剛剛複製的內容）";return[encodeURIComponent(su),encodeURIComponent(b.replace(/\n/g,"\r\n"))]}
 document.addEventListener("click",e=>{const t=e.target.closest("[data-om],[data-omg],[data-omc],[data-omx]");if(!t)return;const d=t.dataset,m=OWNER.email;
  if(d.om){const long=encodeURIComponent($(OMS[d.om][1]).value).length>6000,[a,b]=omParts(d.om,6000);t.href=`mailto:${m}?subject=${a}&body=${b}`;if(long)try{navigator.clipboard.writeText($(OMS[d.om][1]).value).catch(()=>{})}catch(x){}}
@@ -2654,10 +2660,12 @@ function drawSh(){const h=shLoad(),all=orchAll(),myIds=myTreeIds(),myTree=all.fi
  if($("#sh-nm")&&!$("#sh-nm").value&&(h.nm||VNAME))$("#sh-nm").value=h.nm||VNAME;
  const clb=$("#shcloud");
  if(clb){
-  const uBtn=SH_USER&&!SH_USER.isAnon?`<button type="button" class="link" id="shsignout" style="font-size:13px">站主已登入（登出）</button>`:`<button type="button" class="link" id="shsignin" style="font-size:13px;opacity:.75">🔑 站主管理</button>`;
+  const uBtn=SH_USER&&!SH_USER.isAnon?`<button type="button" class="link" id="shsignout" style="font-size:13px">${SH_USER.email==="eledomsgarden@gmail.com"?"站主已登入":"已登入"}（登出）</button>`:`<button type="button" class="link" id="shsignin" style="font-size:13px;opacity:.75">🔑 站主管理</button>`;
   const myBtn=myTree?`<button type="button" class="chip on" id="shfindmine" style="font-size:13.5px;min-height:40px">🌸 找到我的樹（${esc(myTree.no)}）</button>`:"";
   clb.innerHTML=`<span>${esc(SH_CLOUD_MSG||"🌸 免登入就能直接種下你的桃花樹！")}</span><span style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">${myBtn}${uBtn}</span><div class="orch-find-row"><input id="shsearch" type="search" value="${esc(SH_Q)}" placeholder="🔍 輸門牌（如 #003）或暱稱找樹" aria-label="用門牌號碼或暱稱尋找桃花樹"></div>`;
  }
+ drawShTrees();}
+function drawShTrees(){const h=shLoad(),all=orchAll(),myIds=myTreeIds();
  const names={};all.forEach(x=>{const k=x.n||"一位有緣人";names[k]=(names[k]||0)+1});
  const q=SH_Q.trim().toLowerCase();
  const vis=all.filter(x=>{
@@ -2676,7 +2684,7 @@ function drawSh(){const h=shLoad(),all=orchAll(),myIds=myTreeIds(),myTree=all.fi
  $("#shprev").hidden=!SH_IMG;if(SH_IMG)$("#shprevimg").src=SH_IMG;
  shOut();save()}
 function shOut(){const h=shLoad(),w=$("#shw");if($("#shn"))$("#shn").textContent=h.tx.length;if(w){w.hidden=!SHX.test(h.tx);w.textContent=w.hidden?"":"這段好像提到了治療或改善身體狀況。種在公開桃花林的分享只寫香氣和心情喔，換個溫柔的說法吧！"}if($("#shmsg"))$("#shmsg").value=shMsg()}
-document.addEventListener("input",e=>{if(e.target&&e.target.id==="shsearch"){SH_Q=e.target.value||"";drawSh();const el=$("#shsearch");if(el){el.focus();el.setSelectionRange(el.value.length,el.value.length)}return}const m=/^sh-(tx|nm)$/.exec(e.target.id||"");if(!m)return;shLoad();S.sh[m[1]]=e.target.value.slice(0,m[1]==="tx"?300:12);shSave();shOut();if($("#shcop"))$("#shcop").textContent=""});
+document.addEventListener("input",e=>{if(e.target&&e.target.id==="shsearch"){SH_Q=e.target.value||"";drawShTrees();return}const m=/^sh-(tx|nm)$/.exec(e.target.id||"");if(!m)return;shLoad();S.sh[m[1]]=e.target.value.slice(0,m[1]==="tx"?300:12);shSave();shOut();if($("#shcop"))$("#shcop").textContent=""});
 document.addEventListener("change",e=>{if(e.target.id!=="sh-file")return;const f=e.target.files&&e.target.files[0];if(!f)return;const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const cv=document.createElement("canvas"),mx=500,sc=Math.min(1,mx/Math.max(im.width,im.height));cv.width=Math.round(im.width*sc);cv.height=Math.round(im.height*sc);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);let q=.72,uri=cv.toDataURL("image/jpeg",q);while(uri.length>175000&&q>.3){q-=.12;uri=cv.toDataURL("image/jpeg",q)}SH_IMG=uri.length<=178000?uri:"";$("#shprev").hidden=!SH_IMG;if(SH_IMG){$("#shprevimg").src=SH_IMG;$("#shfileh").textContent="照片已壓縮準備好，按下「種下桃花樹」就會一起雲端同步！"}else{$("#shfileh").textContent="這張照片檔案太大，請換一張小一點的圖片喔！"}};im.src=fr.result};fr.readAsDataURL(f)});
 document.addEventListener("click",async e=>{
  const tr=e.target.closest&&e.target.closest("[data-otree]");if(tr){SH_SEL=tr.dataset.otree;SH_NEW="";drawSh();const d=$("#shdetail");if(d)d.scrollIntoView({behavior:"smooth",block:"nearest"});return}
@@ -2694,15 +2702,12 @@ document.addEventListener("click",async e=>{
   const nm=(h.nm.trim()||"一位有緣人").slice(0,20),now=new Date(),ds=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")}`;
   const btn=$("#shplant");if(btn)btn.disabled=true;
   o.textContent="🌸 正在將你的桃花樹種進桃花林…";
-  const nextNo="#"+String(orchAll().length+1).padStart(3,"0");
+  const _maxN=orchAll().reduce((mx,x)=>{const m=/#(\d+)/.exec(x.no||"");return m?Math.max(mx,+m[1]):mx},orchAll().length);const nextNo="#"+String(_maxN+1).padStart(3,"0");
   const payload={n:nm,t:(h.tx.trim()||"留下一張今天的美好回憶。").slice(0,300),img:SH_IMG||"",col:h.col||"pink",d:ds,no:nextNo};
   try{
    let newId=null;
    try{newId=await window.ORCH_CLOUD.plant(payload)}catch(ce){newId=null}
-   if(!newId){
-    newId="loc-"+Date.now();
-    const lt=myLocalTrees();lt.unshift({...payload,id:newId,cloud:false});wPut("yl-my-local-trees",lt.slice(0,30));
-   }
+   if(!newId){o.textContent="雲端暫時連不上，這棵樹還沒公開送出，文字已幫你保留，請稍後再按一次喔！";return}
    if(newId){
     saveMyTreeId(newId);
     SH_SEL=newId;SH_NEW=newId;SH_FILT="all";SH_Q="";S.sh.tx="";SH_IMG="";if($("#sh-file"))$("#sh-file").value="";shSave();drawSh();
@@ -3134,7 +3139,7 @@ function radarSVG(st,hasNow,hasOwn){const n=st.length;if(n<3)return"";const cx=2
  if(hasNow){const bp=radarPts(n,cx,cy,r,st.map(s=>10-s.bal));g+=`<polygon points="${poly(bp)}" fill="url(#rdBalG)" stroke="#ce2a4f" stroke-width="2.8" stroke-linejoin="round"/>`+bp.map((q,i)=>`<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="7.5" fill="${lvCol(11-Math.round(st[i].bal))}" opacity=".28"/><circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="5.2" fill="${lvCol(11-Math.round(st[i].bal))}" stroke="#fff" stroke-width="2"/>`).join("")}
  st.forEach((s,i)=>{const a=-Math.PI/2+i*2*Math.PI/n,ca=Math.cos(a),sa=Math.sin(a),topPush=sa<-0.7?24:0,bx=cx+(r+56)*ca,by=cy+(r+52)*sa-topPush,[ck,bg]=smap[s.sys]||["num","#fce6ec"];
   const raw=(typeof CICO!=="undefined"&&CICO[ck])?CICO[ck].replace(/id="d"/g,`id="rdg_${ck}_${i}"`).replace(/#d\)/g,`#rdg_${ck}_${i})`).replace(/width="64" height="64"/,`x="${(bx-19).toFixed(1)}" y="${(by-22).toFixed(1)}" width="38" height="38"`):"";
-  const scTxt=[hasNow&&`共鳴 ${res9(s.bal)}`,hasOwn&&s.cov!=null&&`照顧 ${s.cov}`].filter(Boolean).join("・");
+  const scTxt=[hasNow&&`共鳴 ${res9(s.bal)}`,hasOwn&&s.cov!=null&&`手邊 ${s.cov}`].filter(Boolean).join("・");
   const pw=scTxt.length>7?90:58;
   g+=`<circle cx="${bx.toFixed(1)}" cy="${(by-3).toFixed(1)}" r="20.5" fill="${bg}" stroke="#e3c2c9" stroke-width="1.4"/>${raw}<text x="${bx.toFixed(1)}" y="${(by+29).toFixed(1)}" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4a2129">${esc(s.sys)}</text>`;
   if(scTxt)g+=`<rect x="${(bx-pw/2).toFixed(1)}" y="${(by+34).toFixed(1)}" width="${pw}" height="18" rx="9" fill="#fffaf5" stroke="#e4cfd3" stroke-width="1"/><text x="${bx.toFixed(1)}" y="${(by+46.5).toFixed(1)}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7a4c56">${scTxt}</text>`});
@@ -3166,13 +3171,13 @@ async function meImage(){const M=S.me;if(!M)return;const R=meData(),NM=M.name||"
     for(const k of[2,4,6,8,10]){ctx.lineWidth=k===10?3:1.5;path(radarPts(n,cx,cy,rad,st.map(()=>k)));ctx.stroke()}radarPts(n,cx,cy,rad,st.map(()=>10)).forEach(q=>{ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(q[0],q[1]);ctx.stroke()});
     if(R.hasOwn){ctx.save();ctx.setLineDash([14,10]);path(radarPts(n,cx,cy,rad,st.map(s=>s.cov)));ctx.fillStyle="rgba(199,154,58,.18)";ctx.fill();ctx.strokeStyle=C.gold;ctx.lineWidth=5;ctx.stroke();ctx.restore()}
     if(R.hasNow){const p=radarPts(n,cx,cy,rad,st.map(s=>10-s.bal));path(p);ctx.fillStyle="rgba(168,40,69,.25)";ctx.fill();ctx.strokeStyle=C.acc;ctx.lineWidth=5;ctx.stroke();p.forEach((q,i)=>{ctx.beginPath();ctx.arc(q[0],q[1],11,0,7);ctx.fillStyle=lvCol(11-Math.round(st[i].bal));ctx.fill();ctx.lineWidth=3;ctx.strokeStyle="#fff";ctx.stroke()})}
-    ctx.textAlign="center";st.forEach((s,i)=>{const a=-Math.PI/2+i*2*Math.PI/n,x=cx+(rad+70)*Math.cos(a),yy=cy+(rad+52)*Math.sin(a);ctx.font=`700 28px ${F}`;ctx.fillStyle=C.ink;ctx.fillText(`${s.ic} ${s.sys}`,x,yy-26);ctx.font=`500 22px ${F}`;ctx.fillStyle=C.mut;ctx.fillText(`${R.hasNow?"平衡 "+s.bal:""}${R.hasNow&&R.hasOwn?"・":""}${R.hasOwn&&s.cov!=null?"照顧 "+s.cov:""}`,x,yy+10)});ctx.textAlign="left";
-    ctx.font=`700 24px ${F}`;let lx=P+40;const ly=y0+hgt-52;if(R.hasNow){ctx.fillStyle=C.acc;ctx.fillRect(lx,ly+12,44,6);ctx.fillText("現在的共鳴度",lx+56,ly);lx+=260}if(R.hasOwn){ctx.fillStyle=C.gold;ctx.fillRect(lx,ly+12,16,6);ctx.fillRect(lx+24,ly+12,16,6);ctx.fillText("手邊香氣覆蓋",lx+52,ly)}}
+    ctx.textAlign="center";st.forEach((s,i)=>{const a=-Math.PI/2+i*2*Math.PI/n,x=cx+(rad+70)*Math.cos(a),yy=cy+(rad+52)*Math.sin(a);ctx.font=`700 28px ${F}`;ctx.fillStyle=C.ink;ctx.fillText(`${s.ic} ${s.sys}`,x,yy-26);ctx.font=`500 22px ${F}`;ctx.fillStyle=C.mut;ctx.fillText(`${R.hasNow?"共鳴 "+res9(s.bal):""}${R.hasNow&&R.hasOwn?"・":""}${R.hasOwn&&s.cov!=null?"手邊 "+s.cov:""}`,x,yy+10)});ctx.textAlign="left";
+    ctx.font=`700 24px ${F}`;let lx=P+40;const ly=y0+hgt-52;if(R.hasNow){ctx.fillStyle=C.acc;ctx.fillRect(lx,ly+12,44,6);ctx.fillText("現在的共鳴度",lx+56,ly);lx+=260}if(R.hasOwn){ctx.fillStyle=C.gold;ctx.fillRect(lx,ly+12,16,6);ctx.fillRect(lx+24,ly+12,16,6);ctx.fillText("手邊香氣",lx+52,ly)}}
    y=y0+hgt+22}
   R.cards.forEach(([tab,ic,sys,tt])=>{const tp=R.top[sys],title=tt.replace(/（[A-Za-z ]+）/,""),sx=R.stats.find(v=>v.sys===sys);
    box(P,W-2*P,(x,w)=>{const ys=y;if(draw){ctx.font=`400 56px ${F}`;ctx.fillStyle=C.ink;ctx.fillText(ic,x,ys+4)}const tx=x+82,tw_=w-82;T(sys,24,700,C.acc2,tx,tw_,34);T(title,34,700,C.ink,tx,tw_,46);
     if(tp){y+=12;if(draw){ctx.strokeStyle="rgba(168,40,69,.15)";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(tx,y);ctx.lineTo(x+w,y);ctx.stroke()}y+=14;
-     if(sx&&(sx.bal!=null||sx.cov!=null)){T(`${sx.bal!=null?"共鳴度 "+sx.bal+"／10・"+balWord(sx.bal):""}${sx.bal!=null&&sx.cov!=null?"　　":""}${sx.cov!=null?"手邊香氣 "+sx.cov+"／10":""}`,27,700,sx.bal!=null?lvCol(11-Math.round(sx.bal)):C.gold,tx,tw_,40);y+=4}const nm=n=>BY[n].zh.split("（")[0];T("🧪 複方　"+tp.b.map((n,i)=>["①","②"][i]+" "+nm(n)).join("　　"),29,500,C.ink,tx,tw_,42);y+=2;T("💧 單方　① "+tp.s.map(k=>oilName(k).split("（")[0]).join(""),29,500,C.ink,tx,tw_,42)}
+     if(sx&&(sx.bal!=null||sx.cov!=null)){T(`${sx.bal!=null?"共鳴度 "+res9(sx.bal)+"／10・"+balWord(sx.bal):""}${sx.bal!=null&&sx.cov!=null?"　　":""}${sx.cov!=null?"手邊香氣 "+sx.cov+"／10":""}`,27,700,sx.bal!=null?lvCol(11-Math.round(sx.bal)):C.gold,tx,tw_,40);y+=4}const nm=n=>BY[n].zh.split("（")[0];T("🧪 複方　"+tp.b.map((n,i)=>["①","②"][i]+" "+nm(n)).join("　　"),29,500,C.ink,tx,tw_,42);y+=2;T("💧 單方　① "+tp.s.map(k=>oilName(k).split("（")[0]).join(""),29,500,C.ink,tx,tw_,42)}
     if(y<ys+72)y=ys+72},C.card,26);y+=18});
   // 課題
   const th=R.th.filter(x=>x[1].length>1).slice(0,4);
@@ -3393,7 +3398,6 @@ document.addEventListener("click",e=>{const t=e.target.closest("button,.leaf,.br
  if(d.num){S.num=+d.num;drawNum();return}
  if(d.ch){S.ch=d.ch;S.tab="chakras";location.hash="chakras";show();if(!t.classList.contains("mood"))scrollTo({top:0});return}
  if(d.oil2){if(D.singles.some(s=>s[4]===d.oil2)){d.sgo=D.singles.find(s=>s[4]===d.oil2)[1]}else{pickIng(d.oil2);return}}
- if(false){const sy=D.sym.find(x=>x.l===d.gosym);S.tab="symptoms";S.sg=sy.g;S.sy=sy.l;S.symall=0;($("#symq")||{}).value="";location.hash="symptoms";show();scrollTo({top:0});return}
  if(d.sg){S.sg=d.sg;S.sy="";S.symall=0;drawSym();return}
  if(d.sy){S.sy=d.sy;S.symall=0;drawSym();return}
  if(d.symall){S.symall=S.symall?0:1;drawSym();return}
@@ -3887,7 +3891,7 @@ function fStep(){const N=S.now,nm=S.who?esc(nmU()):VNAME?esc(VNAME):"",an=e=>`<b
   ${uNo()?"":`${fGap()}${recsHtml}${f4Safe([...allShown])}`}
  `+(uPet()?PETGO:go9("step5","再認識天生的自己"))+sk9("step1","重新選心情")}
  if(FS===5&&uPet())return sec9(`${nm}的這一段先休息`,"生日和個性的介紹是給人看的。毛孩的今天，看牠的樣子就很好。")+PETGO;
- if(FS===5){const hasB=!!(wPs()&&!FE);if(hasB)setTimeout(()=>{if($("#sh9img")&&!$("#sh9img").children.length)draw9()},80);const sysBar=hasB?`<div class="f5-sysbar" aria-label="生命靈數、MBTI、瑪雅曆、人類圖、占星五個系統">${["num","mbti","maya","hd","star"].map(k=>`<span class="f5-sb">${si9(k,"f5")}</span>`).join("")}</div>`:"";return sec9(hasB?`命定•藍圖｜${nm||"你"}天生的樣子`:"命定•藍圖｜生日那天，天空長什麼樣子？",hasB?"":"填了生日，會遇見屬於"+(nm||"你")+"的貓咪。只問這一次，不想填可以跳過。")+sysBar+`<div id="ffate">${fFate()}</div>${hasB?`<div class="cat-merge-wrap" style="margin-top:16px">${sh9box()}</div>`:""}<div class="f5go">${go9("step6",`看${nm||"我"}的人生風景`)}</div><div class="f5sk">${sk9("step6","先跳過，去看人生風景")}</div>`;}
+ if(FS===5){const hasB=!!(wPs()&&!FE);if(hasB)setTimeout(()=>{if($("#sh9img")&&!$("#sh9img").children.length)draw9()},80);const sysBar=hasB?`<div class="f5-sysbar" aria-label="生命靈數、MBTI、瑪雅曆、人類圖、占星五個系統">${["num","mbti","maya","hd","star"].map(k=>`<span class="f5-sb">${si9(k,"f5")}</span>`).join("")}</div>`:"";return sec9(hasB?`命定•藍圖｜${nm||"你"}天生的樣子`:"命定•藍圖｜生日那天，天空長什麼樣子？",hasB?"":"填了生日，會遇見屬於"+(nm||"你")+"的貓咪。只問這一次，不想填可以跳過。")+sysBar+`<div id="ffate">${fFate()}</div>${hasB?`<div class="cat-merge-wrap" style="margin-top:16px">${sh9box()}</div>`:""}<div class="f5go">${go9("step6",`去岸邊抽一張祝福卡`)}</div><div class="f5sk">${sk9("step6","先跳過，去岸邊抽祝福卡")}</div>`;}
  if(FS===6){const dk=cardDeck(),c=S.card!=null?dk[S.card]:null;const cardBox=`<div class="s6-dock"><div class="s6-hero">${dockNap9()}<span class="s6-pill">⛵ 船夫靠岸等你囉</span><h1>${nm?`<span style="white-space:nowrap">${esc(nm)}</span>，`:""}抽一張桃花園祝福牌卡</h1><p class="hint" style="margin:4px 0 12px">深呼吸一下，點開今天的專屬小祝福，帶回日常慢慢品味 ✨</p></div><div class="cardwrap" id="s6ang">${c?`<div class="pcard front" key="${S.card}">${c.img?`<img src="${esc(c.img)}" alt="${esc(c.t)}">`:`<div class="pcico">${c.k?blendIcon(c.k,84):"✨"}</div><b>${esc(c.t)}</b>${c.en?`<i>${esc(c.en)}</i>`:""}<p>${esc(c.d)}</p>`}</div>`:`<button class="pcard back" data-draw="1" aria-label="抽一張桃花園祝福牌卡"><span>🌸</span><b>點我抽一張祝福卡</b></button>`}</div>${c?`<div style="text-align:center;margin:10px 0 4px"><button type="button" class="chip" data-draw="1" style="min-height:44px">🔀 再抽一張祝福卡</button></div>`:""}</div>`;return cardBox+go9("step7","約沐霏手作體驗或自我覺察練習");}
  return `<div class="s7-hero">${dockNap9()}<div class="s7-txt"><span class="s7-pill">抵達桃花園・船夫靠岸囉</span><h1>約沐霏手作體驗或自我覺察練習</h1><div class="s7-flow" aria-label="預約流程三步驟"><div class="s7-st"><span class="s7-ic s7-ic1" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="8.5" y="9" width="7" height="10.5" rx="2" fill="#fde3e9" stroke="#b83b58" stroke-width="1.5"/><rect x="10" y="5.5" width="4" height="3.5" rx="1" fill="#e8b35a" stroke="#9e6d24" stroke-width="1.2"/><circle cx="12" cy="14.2" r="2" fill="#e87996"/></svg></span><b>香氣足跡</b><small>已收進小卡</small></div><span class="s7-ar" aria-hidden="true">›</span><div class="s7-st"><span class="s7-ic s7-ic2" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2.5" fill="#fff3e0" stroke="#b97530" stroke-width="1.5"/><path d="M5,7.5 L12,13 L19,7.5" fill="none" stroke="#b97530" stroke-width="1.5" stroke-linecap="round"/></svg></span><b>自動整理</b><small>成暖心訊息</small></div><span class="s7-ar" aria-hidden="true">›</span><div class="s7-st"><span class="s7-ic s7-ic3" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4,11.5 L19.5,5.5 L15.5,19 L11.2,14.2 Z" fill="#e2f4ea" stroke="#3c8a62" stroke-width="1.5" stroke-linejoin="round"/><path d="M19.5,5.5 L11.2,14.2" stroke="#3c8a62" stroke-width="1.4"/></svg></span><b>由你寄出</b><small>自在約沐霏</small></div></div></div></div>`+(fHas()||wPs()?`<details class="dt9 dt9-jr" open><summary><span class="dt9-t">這一路的自己</span><span class="dt9-sub">點右上角可以隨時回去微調</span></summary><ul class="sum9">${sum9()}</ul></details>`:"")}
 const DOCK_POSES=[
@@ -4202,7 +4206,7 @@ if(typeof module!=="undefined")module.exports=WKQUIZ;
 
 const SIC=k=>`<svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="#8a4a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${{nerve:'<path d="M20 9c-4-4-11-1-10 4-5 1-5 8-1 10-1 5 5 8 11 6V9Z" fill="#f6d3d3"/><path d="M20 9c4-4 11-1 10 4 5 1 5 8 1 10 1 5-5 8-11 6M20 9v23M14 16q3 0 3 3M26 16q-3 0-3 3"/>',endo:'<circle cx="13" cy="15" r="5" fill="#f6dcc0"/><circle cx="27" cy="15" r="5" fill="#f6dcc0"/><path d="M13 20q0 8 7 11 7-3 7-11M18 15h4"/>',circ:'<path d="M20 32C9 24 7 18 9 13c3-5 9-4 11 1 2-5 8-6 11-1 2 5 0 11-11 19Z" fill="#f3b9bf"/><path d="M11 21h5l2-4 4 7 2-3h5"/>',lymph:'<path d="M20 7q10 12 9 18-1 8-9 8t-9-8q-1-6 9-18Z" fill="#d5e4e2"/><path d="M15 25q0 4 4 4"/>',immune:'<path d="M20 7l11 4q1 15-11 22Q8 26 9 11Z" fill="#e2e8d4"/><path d="M15 20l4 4 7-8"/>',resp:'<path d="M17 14q-8 3-9 13 0 5 4 5 5 0 5-5ZM23 14q8 3 9 13 0 5-4 5-5 0-5-5Z" fill="#f6d3d3"/><path d="M20 7v8l-3 3M20 15l3 3"/>',digest:'<path d="M16 7v7q-8 3-7 11 2 8 11 8 11-1 11-11 0-7-6-7-4 0-5 5-3 0-3-4V7" fill="#f6dcc0"/>',urin:'<path d="M12 9q-5 1-4 8 2 7 6 5 3-2 1-6 1-6-3-7ZM28 9q5 1 4 8-2 7-6 5-3-2-1-6-1-6 3-7Z" fill="#eec7bd"/><path d="M15 18q2 5 3 8M25 18q-2 5-3 8M16 27q4-2 8 0 1 6-4 6t-4-6Z"/>',repro:'<g fill="#f3b9bf"><circle cx="20" cy="12" r="5"/><circle cx="28" cy="18" r="5"/><circle cx="25" cy="27" r="5"/><circle cx="15" cy="27" r="5"/><circle cx="12" cy="18" r="5"/></g><circle cx="20" cy="20" r="3" fill="#fff6e2"/>',muscle:'<path d="M9 30q-2-12 4-20l6-1 1 5-4 2q0 5 3 6 8-4 12 3 2 7-6 8-9 1-16-3Z" fill="#f3cdbd"/><path d="M19 22q-1 3-4 4"/>',bone:'<path d="M12 12q-4-4 0-6 4-1 4 4l12 14q5-1 5 3-1 3-4 2 0 5-4 4-3-2-1-6L12 15q-5 1-5-2 1-3 5-1Z" fill="#fbf1e2"/>',skin:'<path d="M13 32q-5-7-6-12 2-3 5 2V11q2-3 4 0V8q2-3 4 0v2q2-3 4 0v3q3-2 4 1v9q0 6-4 9Z" fill="#f6dfd0"/>'}[k]||''}</svg>`;
 /* ── 新路線：九站，每件事只問一次。沿用原本的資料（S.now、S.own、S.ps、S.ct）── */
-const ST9=["渡口","小船","心情•絮語","身體•呢喃","手邊的精油","桃林•香記","命定•藍圖","人生風景","約沐霏"],MOREV=["more","partner","garden","about","season","newbie"];
+const ST9=["渡口","小船","心情•絮語","身體•呢喃","手邊的精油","桃林•香記","命定•藍圖","靠岸•祝福","約沐霏"],MOREV=["more","partner","garden","about","season","newbie"];
 let VW="home";
 // 把現成的畫面（花園、人體圖、人生風景）借到目前這一站，離開時放回原位，畫面和資料都只有一份
 const PARK=[];
@@ -6456,7 +6460,7 @@ async function bootOrchCloud() {
       });
     } catch (e) {}
     async function ensureSignIn() {
-      if (auth.currentUser) return auth.currentUser;
+      if (auth.currentUser && !auth.currentUser.isAnonymous) return auth.currentUser;
       try {
         const res = await signInWithPopup(auth, provider);
         return res.user;
@@ -6485,8 +6489,8 @@ document.addEventListener("click", (e) => {
 });
 setTimeout(checkShareLazyBoot, 200);
 window.ORCH_CLOUD = {
-  async signIn() { const f = await bootOrchCloud(); await f.ensureSignIn(); },
-  async signOut() { const f = await bootOrchCloud(); try { await f.signOut(f.auth); } catch (e) {} },
+  async signIn() { const f = await bootOrchCloud(); if (!f) return; await f.ensureSignIn(); },
+  async signOut() { const f = await bootOrchCloud(); if (!f) return; try { await f.signOut(f.auth); } catch (e) {} },
   async plant(payload) {
     const f = await bootOrchCloud();
     if (!f) return null;
@@ -6499,6 +6503,7 @@ window.ORCH_CLOUD = {
       img: typeof payload.img === "string" && payload.img.length <= 180000 ? payload.img : "",
       col: ["pink", "white", "gold"].includes(payload.col) ? payload.col : "pink",
       d: String(payload.d || "").slice(0, 10),
+      no: String(payload.no || "").slice(0, 8),
       createdAt: f.serverTimestamp()
     };
     const ref = await f.addDoc(f.collection(f.db, "orchard_trees"), data);
@@ -6506,7 +6511,8 @@ window.ORCH_CLOUD = {
   },
   async remove(id) {
     const f = await bootOrchCloud();
-    const user = await f.ensureSignIn();
+    if (!f) return false;
+    const user = f.auth.currentUser || await f.ensureSignIn();
     if (!user || !id) return false;
     await f.deleteDoc(f.doc(f.db, "orchard_trees", id));
     return true;
@@ -6869,13 +6875,22 @@ window.GARDEN_SND=SND;
 SND.renderList();
 
 const sndPanel=document.getElementById("sndPanel"),sndListBtn=document.getElementById("sndListBtn");
+function a11ySay(t){const el=document.getElementById("a11yLive");if(el){el.textContent="";setTimeout(()=>{el.textContent=t},30)}}
 function toggleSndPanel(force){
  if(!sndPanel)return;
  const open=force==null?sndPanel.hidden:!!force;
  sndPanel.hidden=!open;
  if(sndListBtn){sndListBtn.classList.toggle("open",open);sndListBtn.setAttribute("aria-expanded",String(open))}
- if(open)SND.renderList();
+ if(open){SND.renderList();setTimeout(()=>{const x=document.getElementById("sndPanelX");if(x)x.focus();},40);a11ySay("已打開桃花園點歌機，按 Esc 鍵可關閉")}
+ else if(sndListBtn&&document.activeElement&&sndPanel.contains(document.activeElement)){sndListBtn.focus()}
 }
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape"){
+  if(sndPanel&&!sndPanel.hidden){toggleSndPanel(false);a11ySay("已關閉點歌機");return}
+  const vrEl=document.getElementById("vrOrchard");
+  if(vrEl&&!vrEl.hidden){if(typeof vrClose==="function")vrClose();a11ySay("已離開動態桃花林");return}
+ }
+});
 document.getElementById("sndFab")?.addEventListener("click",()=>SND.toggle());
 sndListBtn?.addEventListener("click",()=>toggleSndPanel());
 document.getElementById("sndPanelX")?.addEventListener("click",()=>toggleSndPanel(false));
@@ -6988,7 +7003,7 @@ function vrRenderPets(){
 }
 function vrSyncAsmr(){
  const cfg=VR_SCENES[vrScene]||VR_SCENES.boat;
- const allow=vrAsmrOn;
+ const allow=vrAsmrOn&&cfg.pureAsmr;
  if(vid){vid.muted=!allow;vid.volume=0.65}
  if(asmrBtn){
   asmrBtn.classList.toggle("on",allow);
@@ -7058,7 +7073,7 @@ function vrToggleTour(force){
   if(h)h.textContent=(VR_SCENES[vrScene]||VR_SCENES.boat).hint;
  }
 }
-let vrPrevVol=null;
+let vrPrevState=null;
 function vrOpen(focusId){
  vrBuildPetals();
  toggleSndPanel(false);
@@ -7068,7 +7083,7 @@ function vrOpen(focusId){
  vrTourOn=true;
  vrAsmrOn=true;
  const startScene=focusId?"deer":"boat";
- if(vrPrevVol===null)vrPrevVol=SND.vol;
+ if(!vrPrevState)vrPrevState={on:SND.on,id:SND.curId,vol:SND.vol};
  SND.setVol(0.22);
  SND.playTrack("m13",true);
  vrSetScene(startScene,0,false);
@@ -7078,7 +7093,12 @@ function vrClose(){
  vrTourOn=false;
  if(vid){vid.pause();vid.classList.remove("ready")}
  if(vidBg)vidBg.pause();
- if(vrPrevVol!==null){SND.setVol(vrPrevVol);vrPrevVol=null}
+ if(vrPrevState){
+  const st=vrPrevState;vrPrevState=null;
+  SND.setVol(st.vol);
+  if(st.on)SND.playTrack(st.id,true);
+  else SND.toggle(false);
+ }
  vr.hidden=true;vr.classList.remove("zen");cardEl.hidden=true;
 }
 
@@ -7306,17 +7326,7 @@ body[data-v="home"] #fzctrl { top: calc(56px + clamp(148px, 28dvh, 210px)) !impo
 }
 #home .cv::before { top: 0; height: 64px; background: linear-gradient(180deg, var(--bg) 55%, transparent 100%); }
 #home .cv::after { bottom: 0; height: 34px; background: linear-gradient(0deg, var(--bg) 25%, transparent 100%); }
-#home .home-brand-vis {
-  position: relative !important; width: auto !important; height: auto !important;
-  clip: auto !important; overflow: visible !important; margin: 0 auto 4px !important;
-  padding: 2px 12px !important; text-align: center !important; z-index: 3 !important;
-  font-size: clamp(18px, 5vw, 24px) !important; font-weight: 700 !important;
-  color: #6b2336 !important; letter-spacing: 0.08em !important; line-height: 1.3 !important;
-}
-#home .home-brand-vis span {
-  font-family: Georgia, serif; font-style: italic; font-weight: 700;
-  font-size: 0.78em; color: #a82845; margin-left: 4px;
-}
+/* old home-brand-vis removed */
 
 /* Round-2 #12: Enforce >= 44px tap targets on small buttons & >= 13px text on partner page */
 #sndFab, #sndListBtn, [data-pwa], #home .onbn button, .wko-more, [data-ctfish] {
@@ -7418,8 +7428,8 @@ body[data-v]:not([data-v="home"]) #front { padding-top: 10px !important; }
 body[data-v]:not([data-v="home"]) #lgwrap { padding-top: 8px !important; }
 
 /* B. Center Home Logo 100% cleanly on mobile */
-@media (max-width: 720px) {
-  #home { display: block !important; padding-left: 0 !important; padding-right: 0 !important; }
+@media (max-width: 720px) and (orientation: portrait) {
+  body[data-v="home"] > main > #home { display: block !important; padding-left: 0 !important; padding-right: 0 !important; }
   #home .cv {
     display: block !important; width: 100% !important; margin: 0 auto !important;
     padding: 18px 12px 4px !important; text-align: center !important; box-sizing: border-box !important;
@@ -7476,7 +7486,8 @@ body[data-v]:not([data-v="home"]) #lgwrap { padding-top: 8px !important; }
 }
 .vc-step .vc-ic { margin: 0 !important; width: 30px !important; height: 30px !important; }
 .vc-step b { font-size: 13.5px !important; line-height: 1.25 !important; margin: 0 !important; }
-.vc-step span { display: none !important; }
+#contact .vc-step span { display: none !important; }
+#partner .vc-step span { display: block !important; font-size: 13px !important; color: #6e4e56 !important; line-height: 1.4 !important; }
 
 /* F2. 4-step cards (怎麼加入 4 步完成): combine into ONE unified 2x2 infographic card! */
 .vc-steps:has(.vc-step:nth-child(4)) {
@@ -7569,6 +7580,8 @@ body[data-v]:not([data-v="home"]) #sndPanel {
 
 
 /* N2(d) & N16: Full uncropped cover on desktop & landscape mobile */
+#home .cv { width: 100% !important; text-align: center !important; }
+#home .cv picture { display: block !important; width: 100% !important; margin: 0 auto !important; }
 @media (min-width: 721px), (orientation: landscape) and (max-height: 520px) {
   #home .cv img {
     width: auto !important;
@@ -7608,6 +7621,78 @@ body[data-v]:not([data-v="home"]) #sndPanel {
 @keyframes treeGlow { 0%,100% { box-shadow: 0 0 0 0 rgba(168,40,69,.0); } 50% { box-shadow: 0 0 0 8px rgba(168,40,69,.22); } }
 .orch-card.glow { animation: treeGlow 1.1s ease 2; }
 
+
+/* Blind / Screen-reader accessible skip links (hidden visually until focused by keyboard/SR) */
+.a11y-skip-bar { position: fixed; top: 0; left: 0; z-index: 20000; }
+.a11y-skip {
+  position: absolute; left: -9999px; top: 8px;
+  background: #8f2440; color: #fff !important; font-weight: 700; font-size: 15px;
+  padding: 10px 16px; border-radius: 999px; text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,.25); white-space: nowrap;
+}
+.a11y-skip:focus { left: 10px; outline: 3px solid #f7c85c; outline-offset: 2px; }
+/* High-visibility keyboard focus ring across entire site */
+:focus-visible { outline: 3px solid #a82845 !important; outline-offset: 2px !important; }
+
+
+/* B5: Hide #fzctrl during #walk quiz so it never covers quiz options or rain button */
+#walk:not([hidden]) ~ #fzctrl, body:has(#walk:not([hidden])) #fzctrl {
+  visibility: hidden !important; pointer-events: none !important;
+}
+/* B5: Add clean right padding on narrow inner views so text never slips under side dock */
+@media (max-width: 1099px) {
+  body[data-v]:not([data-v="home"]) #front,
+  body[data-v]:not([data-v="home"]) #more,
+  body[data-v]:not([data-v="home"]) #partner,
+  body[data-v]:not([data-v="home"]) #newbie,
+  body[data-v]:not([data-v="home"]) tabs-9.wrap,
+  body[data-v]:not([data-v="home"]) #lgwrap,
+  body[data-v]:not([data-v="home"]) #hdwrap .wrap {
+    padding-left: 14px !important;
+    padding-right: 40px !important;
+  }
+}
+/* B6: Restore >=44px touch height on #sndFab and #sndListBtn, and >=13px on all remaining small texts */
+#sndBar #sndFab, #sndBar #sndListBtn { height: 44px !important; min-height: 44px !important; }
+#sndBar, body[data-v] #sndBar, body[data-v="home"] #sndBar { top: calc(50% - 160px) !important; }
+#fzctrl, body[data-v] #fzctrl, body[data-v="home"] #fzctrl { top: calc(50% - 72px) !important; }
+.orch-no, .s7-sw, .s7-sw span, .s7-st small, .s7-st span, #contact .s7-flow *, #supp .ylf-kicker, #supp .ylf-tag, #supp .ylf-pill {
+  font-size: max(13px, 0.92em) !important;
+}
+
 </style>
+<script>
+(()=>{
+ const say=t=>{const el=document.getElementById("a11yLive");if(el){el.textContent="";setTimeout(()=>{el.textContent=t},30)}};
+ // Keep only ONE active H1 for screen readers by setting aria-hidden on #home when on inner pages
+ const syncHomeA11y=()=>{
+  const h=document.getElementById("home");
+  if(!h)return;
+  const v=document.body.getAttribute("data-v")||"home";
+  if(v==="home")h.removeAttribute("aria-hidden");
+  else h.setAttribute("aria-hidden","true");
+ };
+ syncHomeA11y();
+ new MutationObserver(syncHomeA11y).observe(document.body,{attributes:true,attributeFilter:["data-v"]});
+
+ // Direct skip link to contact Mufei
+ const sc=document.getElementById("a11ySkipContact");
+ if(sc)sc.addEventListener("click",()=>{
+  say("已前往約沐霏聯絡頁面，可直接選擇時段或寄信至 eledomsgarden@gmail.com");
+  setTimeout(()=>{const t=document.querySelector("#contact h1, #contact h2, #ctway");if(t){t.setAttribute("tabindex","-1");t.focus();}},220);
+ });
+
+ // Spoken feedback when toggling booking time slots
+ document.addEventListener("click",e=>{
+  const b=e.target&&e.target.closest&&e.target.closest("[data-ctslot]");
+  if(!b)return;
+  setTimeout(()=>{
+   const on=b.getAttribute("aria-pressed")==="true"||b.classList.contains("on");
+   say((on?"已選取":"已取消")+"預約時段："+(b.getAttribute("aria-label")||b.textContent.trim()));
+  },40);
+ });
+})();
+</script>
+
 </body>
 </html>
