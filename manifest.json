@@ -1,0 +1,14 @@
+{
+  "name": "沐霏的桃花園 Eledom’s Garden",
+  "short_name": "沐霏的桃花園",
+  "description": "回答 4 題，遇見今天陪你的香氣。21 隻心情小動物、213 支精油圖鑑與香氛手作體驗。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf6ef",
+  "theme_color": "#a82845",
+  "lang": "zh-Hant",
+  "icons": [
+    { "src": "i/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "i/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
